@@ -1,0 +1,17 @@
+# Visual Studio build artifacts
+x64/
+Debug/
+Release/
+
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+*.tlog
+
+# User-specific files
+*.user
+
+# Jenkins
+workspace/
